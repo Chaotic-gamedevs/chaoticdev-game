@@ -20,3 +20,8 @@ this program. If not, see <https://www.gnu.org/licenses/>.
 SPDX-License-Identifier: GPL-3.0-or-later
 
 The full license text is in [LICENSE](LICENSE).
+
+## Contributing
+
+所有贡献者需先签署 [贡献者许可协议（CLA）](CLA.md)，流程见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+你保留自己代码的著作权，仅授予组织不可撤销的使用与再许可权。
